@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>~Nails By Bea | Studio & Academy</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="logo">💅 ~Nails By Bea</div>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#academy">Academia</a></li> <li><a href="#precios">Precios</a></li>
+                <li><a href="#contacto" class="btn-reserva">Reservar</a></li>
+            </ul>
+        </nav>
+        <button id="btn-tema" class="btn-theme"><i class="fas fa-moon"></i></button>
+    </header>
+
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <div class="profile-container">
+                <img src="imagenes/perfil.jpg" alt="Bea Nail Artist" class="profile-pic">
+                <span class="badge">Artist & Educator</span>
+            </div>
+            
+            <h1>Arte y Estilo en tus Manos</h1>
+            <p>Especialistas en Soft Gel, Manicura Rusa y formación profesional.</p>
+            
+            <div class="hero-buttons">
+                <button onclick="location.href='#precios'" class="btn-main">Ver Ofertas</button>
+                <a href="https://wa.me/51942576166" target="_blank" class="btn-whatsapp">
+                    <i class="fab fa-whatsapp"></i> WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="servicios" class="container">
+        <h2><span class="highlight">Mis</span> Servicios Exclusivos</h2>
+        <div class="cards-container">
+            
+            <div class="card">
+                <div class="etiqueta-oferta">¡Popular!</div>
+                <img src="imagenes/unasmanos.jpg" alt="Manicura Gel">
+                <div class="card-content">
+                    <h3>Manicura Gel</h3>
+                    <p>Esmaltado permanente con acabado brillante y nivelación (Duración 3 semanas).</p>
+                    <span class="precio">Desde S/ 35.00</span>
+                </div>
+            </div>
+            
+            <div class="card">
+                <img src="imagenes/unasmanos2.jpg" alt="Soft Gel">
+                <div class="card-content">
+                    <h3>Soft Gel Tips</h3>
+                    <p>Extensiones completas ultra ligeras, resistentes y con apariencia natural.</p>
+                    <span class="precio">Desde S/ 60.00</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="imagenes/unasmanos3.jpg" alt="Nail Art">
+                <div class="card-content">
+                    <h3>Nail Art Pro</h3>
+                    <p>Diseños a mano alzada, pedrería y efectos especiales.</p>
+                    <p id="info-oculta" style="display: none;">Incluye: Encapsulados, efectos espejo, baby boomer, francesas modernas y limpieza profunda de cutícula.</p>
+                    <button id="btn-leer-mas" class="btn-text">Leer detalles +</button>
+                </div>
+            </div>
+
+             <div class="card">
+                <img src="imagenes/unaspies.jpg" alt="Pedicura Spa">
+                <div class="card-content">
+                    <h3>Pedicura Spa</h3>
+                    <p>Limpieza profunda, exfoliación y esmaltado para pies cansados.</p>
+                    <span class="precio">Desde S/ 30.00</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="academy" class="academy-section">
+        <div class="academy-overlay">
+            <h2>🎓 Bea's Nail Academy</h2>
+            <p>Conviértete en una profesional. Aprende mis técnicas y emprende tu negocio.</p>
+            
+            <div class="cursos-grid">
+                <div class="curso-item">
+                    <i class="fas fa-check-circle"></i>
+                    <span>Taller de Manicura Rusa (Principiantes)</span>
+                </div>
+                <div class="curso-item">
+                    <i class="fas fa-check-circle"></i>
+                    <span>Especialización en Soft Gel</span>
+                </div>
+                <div class="curso-item">
+                    <i class="fas fa-check-circle"></i>
+                    <span>Nail Art & Tendencias 2025</span>
+                </div>
+            </div>
+            
+            <button class="btn-outline" onclick="window.open('https://wa.me/51942576166?text=Hola,%20quisiera%20información%20sobre%20las%20clases')">Solicitar Sílabus</button>
+        </div>
+    </section>
+
+    <section id="precios" class="container bg-light">
+        <h2>Lista de Precios & Cotizador</h2>
+        
+        <div class="pricing-layout">
+            <div class="pricing-table">
+                <h3>Tarifario 2025</h3>
+                <div class="price-row">
+                    <span>Manicura Gel (Color entero)</span>
+                    <span class="cost">S/ 35.00</span>
+                </div>
+                <div class="price-row">
+                    <span>Soft Gel (Extensiones)</span>
+                    <span class="cost">S/ 60.00</span>
+                </div>
+                <div class="price-row">
+                    <span>Pedicura Spa Completa</span>
+                    <span class="cost">S/ 30.00</span>
+                </div>
+                <div class="price-row">
+                    <span>Retiro de Sistema</span>
+                    <span class="cost">S/ 15.00</span>
+                </div>
+                <div class="price-row offer">
+                    <span>🔥 COMBO: Manos + Pies Gel</span>
+                    <span class="cost">S/ 60.00</span>
+                </div>
+            </div>
+
+            <div class="calculator-box">
+                <h3>💅 Cotiza tu Cita</h3>
+                <p>Selecciona los servicios que deseas:</p>
+                <form id="calc-form">
+                    <label class="check-container">
+                        <input type="checkbox" value="35" class="service-check"> Manicura Gel (S/35)
+                    </label>
+                    <label class="check-container">
+                        <input type="checkbox" value="60" class="service-check"> Soft Gel (S/60)
+                    </label>
+                    <label class="check-container">
+                        <input type="checkbox" value="30" class="service-check"> Pedicura Spa (S/30)
+                    </label>
+                    <label class="check-container">
+                        <input type="checkbox" value="10" class="service-check"> Nail Art Extra (S/10)
+                    </label>
+                    <label class="check-container">
+                        <input type="checkbox" value="15" class="service-check"> Retiro (S/15)
+                    </label>
+                    
+                    <div class="total-result">
+                        Total Estimado: <span id="total-price">S/ 0.00</span>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="contact-section">
+        <h2>Reserva tu cita</h2>
+        <p>Déjame tus datos y me pondré en contacto contigo.</p>
+        
+        <form id="formulario-contacto">
+            <div class="form-group">
+                <label for="nombre">Nombre Completo:</label>
+                <input type="text" id="nombre" placeholder="Ej: María Pérez">
+            </div>
+            <div class="form-group">
+                <label for="email">Correo Electrónico:</label>
+                <input type="email" id="email" placeholder="correo@ejemplo.com">
+            </div>
+            <div class="form-group">
+                <label for="mensaje">Mensaje:</label>
+                <textarea id="mensaje" rows="4" placeholder="Hola, quisiera agendar para Soft Gel..."></textarea>
+            </div>
+            <button type="submit" class="btn-main full-width">Enviar Solicitud</button>
+        </form>
+
+        <div class="social-links">
+            <a href="https://www.tiktok.com/@nails.bea3" target="_blank"><i class="fab fa-tiktok"></i> @nails.bea3</a>
+            <a href="https://wa.me/51942576166" target="_blank"><i class="fab fa-whatsapp"></i> +51 942 576 166</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>Desarrollado por: <strong>DataCraftVictory</strong> | Taller de Programación Distribuida 2025 &copy;</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

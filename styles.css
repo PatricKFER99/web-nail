@@ -1,0 +1,217 @@
+/* --- VARIABLES Y CONFIGURACIÓN --- */
+:root {
+    --primary: #d63384;       /* Rosa Fuerte */
+    --primary-dark: #a0165a;  /* Rosa Oscuro (Hover) */
+    --bg-soft: #fff0f6;       /* Fondo Rosa Pastel */
+    --accent: #c5a365;        /* Dorado (Toque elegante) */
+    --text: #333333;
+    --white: #ffffff;
+    --shadow: 0 10px 30px rgba(214, 51, 132, 0.1);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body { 
+    font-family: 'Poppins', sans-serif; 
+    background-color: var(--bg-soft); 
+    color: var(--text); 
+    transition: 0.3s;
+}
+
+/* Tipografía Elegante para Títulos */
+h1, h2, h3 { font-family: 'Playfair Display', serif; color: var(--primary); }
+
+/* --- HEADER --- */
+header {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 1rem 5%;
+    display: flex; justify-content: space-between; align-items: center;
+    position: sticky; top: 0; z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+.logo { font-size: 1.5rem; font-weight: 700; color: var(--primary); }
+
+nav ul { list-style: none; display: flex; gap: 20px; align-items: center; }
+nav a { text-decoration: none; color: var(--text); font-weight: 500; transition: 0.3s; }
+nav a:hover { color: var(--primary); }
+
+.btn-reserva {
+    background: var(--primary); color: white !important;
+    padding: 8px 20px; border-radius: 20px;
+}
+
+/* Botón Tema */
+.btn-theme { 
+    background: transparent; border: 2px solid var(--primary); color: var(--primary);
+    padding: 5px 10px; border-radius: 50%; cursor: pointer; font-size: 1.1rem;
+}
+
+/* --- HERO SECTION --- */
+/* REEMPLAZA TU BLOQUE .hero ACTUAL CON ESTE: */
+
+.hero {
+    /* Degradado llamativo: Rosa Fuerte a Un tono más oscuro/violáceo */
+    background: linear-gradient(135deg, #d63384 0%, #9b1c5a 100%);
+    height: 85vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    color: white; /* Texto blanco para que resalte */
+    position: relative;
+    overflow: hidden;
+}
+
+/* Añadimos unas esferas decorativas de fondo (Efecto moderno) */
+.hero::before {
+    content: '';
+    position: absolute;
+    top: -50px; right: -50px;
+    width: 300px; height: 300px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+}
+.hero::after {
+    content: '';
+    position: absolute;
+    bottom: 50px; left: -50px;
+    width: 200px; height: 200px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+}
+
+.profile-pic {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    border: 5px solid rgba(255, 255, 255, 0.8); /* Borde blanco translúcido */
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    object-fit: cover;
+    margin-bottom: 20px;
+    position: relative; z-index: 2;
+}
+
+/* Cambiamos los colores del texto para este fondo oscuro */
+.hero h1 { 
+    font-size: 3.5rem; 
+    margin: 10px 0; 
+    color: #ffffff; /* Título en blanco puro */
+    text-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.hero p { 
+    font-size: 1.2rem; 
+    color: #ffdceb; /* Rosa muy pálido para el subtítulo */
+    margin-bottom: 25px; 
+    font-weight: 300;
+}
+
+/* Ajuste al botón "Ofertas" para que contraste bien */
+.hero .btn-main {
+    background: white;
+    color: #d63384; /* Texto rosa */
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+.hero .btn-main:hover {
+    background: #f0f0f0;
+    transform: scale(1.05);
+}
+
+/* Botones Generales */
+.btn-main, .btn-whatsapp {
+    padding: 12px 30px; border: none; border-radius: 30px;
+    color: white; font-weight: bold; cursor: pointer; text-decoration: none;
+    transition: transform 0.2s; font-size: 1rem;
+}
+.btn-main { background: var(--primary); }
+.btn-whatsapp { background: #25D366; display: inline-flex; align-items: center; gap: 8px; }
+.btn-main:hover, .btn-whatsapp:hover { transform: scale(1.05); }
+
+/* --- SERVICIOS --- */
+.container { padding: 4rem 10%; text-align: center; }
+.cards-container { display: flex; justify-content: center; gap: 2rem; flex-wrap: wrap; }
+
+.card {
+    background: var(--white); border-radius: 20px; width: 280px;
+    overflow: hidden; box-shadow: var(--shadow); position: relative;
+    transition: transform 0.3s;
+}
+.card:hover { transform: translateY(-10px); }
+.card img { width: 100%; height: 220px; object-fit: cover; }
+.card-content { padding: 20px; }
+.precio { display: block; margin-top: 10px; font-weight: bold; color: var(--accent); font-size: 1.1rem; }
+.etiqueta-oferta {
+    position: absolute; top: 15px; left: 15px; background: var(--primary);
+    color: white; padding: 5px 12px; font-size: 0.8rem; border-radius: 15px; font-weight: bold;
+}
+.btn-text { background: none; border: none; color: var(--primary); text-decoration: underline; cursor: pointer; margin-top: 10px; }
+
+/* --- ACADEMIA (CLASES) --- */
+.academy-section {
+    background: linear-gradient(45deg, #1f1f1f, #333);
+    color: white; padding: 4rem 10%; text-align: center;
+}
+.academy-section h2 { color: var(--accent); }
+.cursos-grid { display: flex; justify-content: center; gap: 2rem; flex-wrap: wrap; margin: 2rem 0; }
+.curso-item { display: flex; align-items: center; gap: 10px; font-size: 1.1rem; }
+.curso-item i { color: var(--primary); }
+.btn-outline {
+    background: transparent; border: 2px solid var(--accent); color: var(--accent);
+    padding: 10px 25px; border-radius: 30px; cursor: pointer; font-weight: bold;
+}
+
+/* --- PRECIOS Y CALCULADORA --- */
+.bg-light { background: white; }
+.pricing-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; margin-top: 2rem; text-align: left; }
+
+.pricing-table, .calculator-box {
+    background: var(--bg-soft); padding: 2rem; border-radius: 20px;
+}
+.pricing-table { border: 1px solid #eee; }
+.price-row { display: flex; justify-content: space-between; border-bottom: 1px dashed #ccc; padding: 12px 0; }
+.price-row.offer { color: var(--primary); font-weight: bold; border: none; }
+
+.calculator-box { border: 2px solid var(--primary); }
+.check-container { display: block; margin: 10px 0; cursor: pointer; }
+.total-result { 
+    margin-top: 20px; padding-top: 15px; border-top: 2px solid #ccc; 
+    font-size: 1.5rem; font-weight: bold; color: var(--primary); text-align: right; 
+}
+
+/* --- FORMULARIO (CORREGIDO) --- */
+.contact-section { background-color: var(--bg-soft); padding: 4rem 20px; text-align: center; }
+form {
+    background: white; max-width: 500px; margin: 2rem auto; padding: 2.5rem;
+    border-radius: 20px; box-shadow: var(--shadow); text-align: left;
+}
+.form-group { margin-bottom: 1.5rem; }
+.form-group label { display: block; margin-bottom: 8px; font-weight: 600; }
+.form-group input, .form-group textarea {
+    width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 10px;
+    font-family: 'Poppins', sans-serif;
+}
+.form-group input:focus, .form-group textarea:focus { outline: none; border-color: var(--primary); }
+.full-width { width: 100%; margin-top: 10px; }
+
+.social-links { margin-top: 30px; display: flex; justify-content: center; gap: 20px; }
+.social-links a { text-decoration: none; color: #555; font-size: 1.1rem; }
+
+/* --- FOOTER --- */
+footer { background: #333; color: white; padding: 20px; text-align: center; }
+
+/* --- MODO OSCURO --- */
+body.dark-mode { 
+    background-color: #121212; color: #e0e0e0; 
+    --white: #1e1e1e; --bg-soft: #121212; --shadow: none;
+}
+body.dark-mode header, body.dark-mode form, body.dark-mode .card, body.dark-mode .bg-light { background-color: #1e1e1e; }
+body.dark-mode .pricing-table { background-color: #2c2c2c; border: none; }
+body.dark-mode .calculator-box { background-color: #2c2c2c; }
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    nav ul { display: none; }
+    .hero h1 { font-size: 2.2rem; }
+    .pricing-layout { grid-template-columns: 1fr; }
+}
